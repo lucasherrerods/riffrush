@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, useMotionValueEvent, useScroll } from "framer-motion";
-import logo from "@jogo/src-tauri/icons/icon.png";
+import logo from "@jogo/src/shared/img/logo.png";
 import { IconeGithub } from "@jogo/src/shared/ui/IconeGithub";
 import { LINKS, SECOES } from "@/links";
 
@@ -21,8 +21,7 @@ export function Topo({ inicio = "" }: { inicio?: string }) {
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-4 md:px-6">
         <a href={inicio || "#"} className="flex items-center gap-3">
-          <img src={logo} alt="" className="size-9" />
-          <span className="font-letreiro text-2xl">Riff Rush</span>
+          <img src={logo} alt="Riff Rush" className="h-10 w-auto" />
         </a>
         <div className="hidden items-center gap-8 md:flex">
           {SECOES.map((secao) => (
