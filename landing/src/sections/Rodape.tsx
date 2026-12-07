@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import logo from "@jogo/src-tauri/icons/icon.png";
+import logo from "@jogo/src/shared/img/logo.png";
 import { IconeGithub } from "@jogo/src/shared/ui/IconeGithub";
 import { LINKS, SECOES } from "@/links";
 
@@ -35,8 +35,7 @@ export function Rodape({ inicio = "" }: { inicio?: string }) {
       <div className="mx-auto grid max-w-6xl gap-12 px-4 pt-16 md:grid-cols-12 md:pt-20 md:px-6">
         <div className="md:col-span-5">
           <a href={inicio || "#"} className="flex items-center gap-3">
-            <img src={logo} alt="" className="size-10" />
-            <span className="font-letreiro text-3xl">Riff Rush</span>
+            <img src={logo} alt="Riff Rush" className="h-20 w-auto" />
           </a>
           <p className="mt-4 max-w-[36ch] text-base text-texto-suave">Jogo de ritmo grátis e de código aberto, feito para tocar em grupo.</p>
         </div>
